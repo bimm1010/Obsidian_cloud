@@ -1,0 +1,92 @@
+/* Antigravity Brain - UI ENHANCEMENT V2.0 🧠🚀 */
+
+/* --- 1. Hiệu ứng Tiêu đề chính Gradient Chuyển động --- */
+.cm-header-1, .markdown-rendered h1 {
+    background: linear-gradient(90deg, #ff007c, #bd00ff, #00d4ff, #00ffcc);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientMove 8s ease infinite;
+    font-size: 1.8em !important;
+    border-bottom: 2px solid rgba(255, 0, 124, 0.4) !important;
+    padding-bottom: 8px;
+    letter-spacing: 1px;
+    font-weight: 800;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- 2. Hiệu ứng Neon "Thở" cho Tags --- */
+.tag, .cm-hashtag {
+    background: rgba(255, 204, 0, 0.1) !important;
+    color: #ffcc00 !important;
+    border: 1px solid #ffcc00 !important;
+    border-radius: 20px !important;
+    padding: 2px 10px !important;
+    box-shadow: 0 0 10px rgba(255, 204, 0, 0.3);
+    transition: all 0.3s ease;
+    animation: glowTag 2s ease-in-out infinite alternate;
+}
+
+@keyframes glowTag {
+    from { box-shadow: 0 0 5px rgba(255, 204, 0, 0.2); }
+    to { box-shadow: 0 0 15px rgba(255, 204, 0, 0.6); }
+}
+
+.tag:hover, .cm-hashtag:hover {
+    background: #ffcc00 !important;
+    color: #000 !important;
+    transform: scale(1.1);
+}
+
+/* --- 3. Hover Effect cho File Explorer --- */
+.nav-file-title:hover, .nav-folder-title:hover {
+    background-color: rgba(0, 212, 255, 0.1) !important;
+    color: #00d4ff !important;
+    border-left: 3px solid #00d4ff;
+    padding-left: 10px !important;
+    transition: all 0.2s ease;
+}
+
+/* --- 4. Hiệu ứng Glassmorphism Nâng cao --- */
+.status-bar {
+    background: rgba(20, 20, 20, 0.8) !important;
+    backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(0, 212, 255, 0.2) !important;
+    color: #00d4ff !important;
+}
+
+/* --- 5. Tiêu đề H2 và H3 rực rỡ hơn --- */
+.cm-header-2, .markdown-rendered h2 { 
+    color: #00ffcc !important; 
+    text-shadow: 0 0 8px rgba(0, 255, 204, 0.4); 
+}
+.cm-header-3, .markdown-rendered h3 { 
+    color: #bd00ff !important; 
+    text-shadow: 0 0 8px rgba(189, 0, 255, 0.4); 
+}
+
+/* --- 6. Làm cho trích dẫn (Blockquotes) trông nghệ thuật hơn --- */
+blockquote {
+    border-left: 4px solid #ff007c !important;
+    background: rgba(255, 0, 124, 0.05) !important;
+    border-radius: 0 8px 8px 0;
+    color: #eee !important;
+    font-style: italic;
+}
+
+/* --- 7. Tinh chỉnh các liên kết Internal Links --- */
+.cm-s-obsidian span.cm-hmd-internal-link, .markdown-rendered .internal-link {
+    color: #00d4ff !important;
+    text-decoration: none !important;
+    border-bottom: 1px dashed rgba(0, 212, 255, 0.5);
+}
+
+.cm-s-obsidian span.cm-hmd-internal-link:hover, .markdown-rendered .internal-link:hover {
+    background: rgba(0, 212, 255, 0.1) !important;
+    border-bottom: 1px solid #00d4ff;
+}

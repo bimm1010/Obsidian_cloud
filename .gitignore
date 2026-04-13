@@ -1,0 +1,16 @@
+# Obsidian system files
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/obsidian-git/data.json
+
+# Personal Secrets & Keys (CHẶN ĐỂ BẢO MẬT)
+Note/Key API.md
+Note/Key IDM.md
+Note/Secrets/
+*.env
+*.key
+*.token
+
+# OS generated files
+.DS_Store
+Thumbs.db
